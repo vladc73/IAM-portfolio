@@ -2,7 +2,7 @@
 Cohort: SimplifyIAM Live Cohort 1 Name: Vladimir Clifton LinkedIn: www.linkedin.com/in/vladimirclifton Completed: May 2026
 
 
-What I Built
+## What I Built
 Over five live Saturday sessions I built a complete IAM environment from scratch using midPoint, OpenLDAP, and Auth0. The environment runs on a dedicated cloud server and replicates how IAM provisioning works in a real enterprise engagement.
 
 This repository documents my configuration, screenshots, and decisions for each session. It is intended as portfolio evidence for IAM implementation roles.
@@ -23,57 +23,57 @@ Access management - OIDC and SAML federation
 
 
 
-Session Deliverables
+## Session Deliverables
 Saturday 1 - Architecture and Environment
 Architecture diagram or description committed
 Screenshot: midPoint Screens
 Screenshot: SimplifyHR dashboard running
 Screenshot: OpenLDAP screens and OU structure
 
-What I built: [Fill in - 2 sentences max]
+### What I built: [Fill in - 2 sentences max]
 
-Resume bullet: [Your bullet here]
+### Resume bullet: [Your bullet here]
 
 
-Saturday 2 - Joiner Workflow
+## Saturday 2 - Joiner Workflow
 HR source connector configuration (screenshot or XML snippet)
 Correlation rule definition (screenshot or XML snippet)
 Inbound mapping table (screenshot)
 Screenshot: New Joiner account in OpenLDAP after reconciliation
 
-What I built: [Fill in - 2 sentences max]
+### What I built: [Fill in - 2 sentences max]
 
-Resume bullet: [Your bullet here]
+### Resume bullet: [Your bullet here]
 
 
-Saturday 3 - Mover and Leaver Workflows
+## Saturday 3 - Mover and Leaver Workflows
 Role definitions created (screenshot or XML snippet)
 Mover workflow configuration (screenshot)
 Screenshot: Robert Klein account disabled/deleted after leaver trigger
 Reconciliation results (screenshot)
 
-What I built: [Fill in - 2 sentences max]
+### What I built: [Fill in - 2 sentences max]
 
-Resume bullet: [Your bullet here]
+### Resume bullet: [Your bullet here]
 
 
-Saturday 4 - Access Management
+## Saturday 4 - Access Management
 Auth0 OIDC application configuration (screenshot)
 SAML integration SP and IdP config (screenshot)
 SAML assertion screenshot (redact any sensitive values)
 JWT claims screenshot
 
-What I built: [Fill in - 2 sentences max]
+### What I built: [Fill in - 2 sentences max]
 
-Resume bullet: [Your bullet here]
+### Resume bullet: [Your bullet here]
 
 
-Saturday 5 - Career Preparation
+## Saturday 5 - Career Preparation
 Final resume bullets section (5 bullets, one per session)
 LinkedIn before and after headline
 Mock interview reflection
 
-Resume bullets (copy these to your CV):
+### Resume bullets (copy these to your CV):
 
 [Saturday 1 bullet]
 [Saturday 2 bullet]
@@ -82,7 +82,7 @@ Resume bullets (copy these to your CV):
 [Saturday 5 bullet]
 
 
-My Transformation
+## My Transformation
 Where I started: [Role, experience level, what you could not explain or do before the cohort]
 
 Where I am now: [What you built, what you can demo, what you can now explain in an interview]
