@@ -1,5 +1,5 @@
-#SimplifyIAM IAM Implementation Portfolio
-Cohort: SimplifyIAM Live Cohort 1 Name: [Your Name] LinkedIn: [Your LinkedIn URL] Completed: May 2026
+# SimplifyIAM IAM Implementation Portfolio
+Cohort: SimplifyIAM Live Cohort 1 Name: Vladimir Clifton LinkedIn: www.linkedin.com/in/vladimirclifton Completed: May 2026
 
 
 What I Built
