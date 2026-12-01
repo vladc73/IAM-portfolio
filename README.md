@@ -30,9 +30,9 @@ Screenshot: midPoint Screens
 Screenshot: SimplifyHR dashboard running
 Screenshot: OpenLDAP screens and OU structure
 
-### What I built: [Fill in - 2 sentences max]
+#### What I built: [Fill in - 2 sentences max]
 
-### Resume bullet: [Your bullet here]
+#### Resume bullet: [Your bullet here]
 
 
 ## Saturday 2 - Joiner Workflow
@@ -41,9 +41,9 @@ Correlation rule definition (screenshot or XML snippet)
 Inbound mapping table (screenshot)
 Screenshot: New Joiner account in OpenLDAP after reconciliation
 
-### What I built: [Fill in - 2 sentences max]
+#### What I built: [Fill in - 2 sentences max]
 
-### Resume bullet: [Your bullet here]
+#### Resume bullet: [Your bullet here]
 
 
 ## Saturday 3 - Mover and Leaver Workflows
@@ -52,9 +52,9 @@ Mover workflow configuration (screenshot)
 Screenshot: Robert Klein account disabled/deleted after leaver trigger
 Reconciliation results (screenshot)
 
-### What I built: [Fill in - 2 sentences max]
+#### What I built: [Fill in - 2 sentences max]
 
-### Resume bullet: [Your bullet here]
+#### Resume bullet: [Your bullet here]
 
 
 ## Saturday 4 - Access Management
@@ -63,9 +63,9 @@ SAML integration SP and IdP config (screenshot)
 SAML assertion screenshot (redact any sensitive values)
 JWT claims screenshot
 
-### What I built: [Fill in - 2 sentences max]
+#### What I built: [Fill in - 2 sentences max]
 
-### Resume bullet: [Your bullet here]
+#### Resume bullet: [Your bullet here]
 
 
 ## Saturday 5 - Career Preparation
@@ -73,7 +73,7 @@ Final resume bullets section (5 bullets, one per session)
 LinkedIn before and after headline
 Mock interview reflection
 
-### Resume bullets (copy these to your CV):
+#### Resume bullets (copy these to your CV):
 
 [Saturday 1 bullet]
 [Saturday 2 bullet]
