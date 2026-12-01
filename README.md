@@ -8,7 +8,7 @@ Over five live Saturday sessions I built a complete IAM environment from scratch
 This repository documents my configuration, screenshots, and decisions for each session. It is intended as portfolio evidence for IAM implementation roles.
 
 
-Environment
+## Environment
 Component
 Purpose
 midPoint
