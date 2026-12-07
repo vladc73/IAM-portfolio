@@ -41,9 +41,9 @@ Correlation rule definition (screenshot or XML snippet)
 Inbound mapping table (screenshot)
 Screenshot: New Joiner account in OpenLDAP after reconciliation
 
-#### What I built: [Fill in - 2 sentences max]
+#### What I built: You connected a live HR source to an IGA platform and pulled six identities in automatically, with correct attribute mappings and a correlation rule that prevents duplicates. That is the first half of a real provisioning pipeline, built by you from an empty platform.
 
-#### Resume bullet: [Your bullet here]
+#### Resume bullet: Configured a CSV-based HR source connector in midPoint with inbound attribute mappings, Groovy transformations, and correlation rules to import and deduplicate workforce identities.
 
 
 ## Saturday 3 - Mover and Leaver Workflows
